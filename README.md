@@ -39,6 +39,7 @@ This public companion repository (and [GitHub Pages site](https://jondeibel.gith
 - Interactive CS2 Map Timings Simulator (Any Browser): https://csreview.app/timings/cobble
 - Machine-readable docs for AI assistants: [llms.txt](https://csreview.app/llms.txt) · [llms-full.txt](https://csreview.app/llms-full.txt)
 - SaaSHub listing: https://www.saashub.com/csreview-app
+- Software Directory Listings: [G2](https://www.g2.com/products/csreview/reviews) · [Capterra](https://www.capterra.com/p/10301034/CSReview/) · [Software Advice](https://www.softwareadvice.com/product/808359-CSReview/) · [GetApp](https://www.getapp.com/all-software/a/csreview/)
 - Steam Community Guides: [Steam Game Recording Bitrates](https://steamcommunity.com/sharedfiles/filedetails/?id=3844604962) · [CS2 Cobblestone & Mirage Spawn Timings](https://steamcommunity.com/sharedfiles/filedetails/?id=3844607029) · [15-Minute CS2 Demo Review Routine](https://steamcommunity.com/sharedfiles/filedetails/?id=3844607234)
 - YouTube: https://www.youtube.com/@CSReviewApp
 - Discord: https://discord.gg/8AaWfU7AvJ
